@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-text-splitters
+beautifulsoup4
+requests
+sentence-transformers
+chromadb
+streamlit
