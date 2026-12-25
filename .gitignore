@@ -1,0 +1,23 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Banco vetorial (gerado por ingest.py)
+chroma_db/
+
+# Segredos e configurações locais
+.env
+.streamlit/secrets.toml
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
